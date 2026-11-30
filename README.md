@@ -1,5 +1,7 @@
 # Bonsai
 
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/taurgis)
+
 Bonsai is a standalone local research cache CLI for AI agents. It turns official documentation and web pages into source-cited Markdown artifacts, stores them in a durable local cache, and returns deterministic output that agents can reuse instead of repeatedly scraping the same pages.
 
 The package is published as `@taurgis/bonsai` and installs a `bonsai` binary.
@@ -354,3 +356,11 @@ VitePress from the [`docs/`](docs/) folder). Key pages:
 * [Command Reference](docs/reference/commands.md)
 * [Caching Protocol Specification](docs/reference/cache-protocol.md)
 * [Troubleshooting and Limitations](docs/troubleshooting.md)
+
+---
+
+## Support
+
+If Bonsai is useful, you can buy me a coffee.
+
+<a href="https://buymeacoffee.com/taurgis"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" width="217" height="60" /></a>
