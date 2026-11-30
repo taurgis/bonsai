@@ -445,14 +445,7 @@ export default defineConfig({
       },
     ],
 
-    socialLinks: [
-      { icon: 'github', link: 'https://github.com/taurgis/bonsai' },
-      {
-        icon: 'buymeacoffee',
-        link: 'https://buymeacoffee.com/taurgis',
-        ariaLabel: 'Buy Me a Coffee',
-      },
-    ],
+    socialLinks: [{ icon: 'github', link: 'https://github.com/taurgis/bonsai' }],
 
     // Built-in, dependency-free full-text search.
     // https://vitepress.dev/reference/default-theme-search
